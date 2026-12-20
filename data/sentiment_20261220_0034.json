@@ -1,0 +1,27 @@
+{
+    "timestamp": "2026-12-20T00:34:49.917642",
+    "us_market": {
+        "TSM_ADR_Price": 355.06,
+        "TSM_ADR_Change": "-0.56%",
+        "SOXX_Price": 148.74,
+        "SOXX_Change": "-0.03%"
+    },
+    "vix": {
+        "VIX": 17.39,
+        "VIX_Signal": "😐 正常波動"
+    },
+    "chips": {
+        "Target": "2330 台積電 (12/18)",
+        "Foreign_Net": "+6,480,117 張",
+        "Trust_Net": "+0 張",
+        "Dealer_Net": "-2,788,631 張",
+        "Total_Net": "+881,056 張"
+    },
+    "etf": {
+        "ETF_0050_Premium": "N/A"
+    },
+    "sentiment": {
+        "Score": 50,
+        "Signal": "🟡 中性偏多，觀望為主"
+    }
+}
